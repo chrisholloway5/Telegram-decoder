@@ -31,8 +31,9 @@ You can run it on the command line as follows:
 python main.py <tdata_path> [--passcode <password>] [--show_settings] [--json]
 ```
 `"C:\Users\YOURPCUSERNAME\AppData\Roaming\Telegram Desktop\tdata"`
-OR 
-to preserve data integrity copy \tdata to root folder 
+
+## preserve data integrity
+OR to preserve data integrity copy \tdata to root folder 
 
 and open in intergrated Terminal running comand line 
 
