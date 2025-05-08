@@ -33,7 +33,8 @@ python main.py <tdata_path> [--passcode <password>] [--show_settings] [--json]
 `"C:\Users\YOURPCUSERNAME\AppData\Roaming\Telegram Desktop\tdata"`
 
 ## Preserve data integrity
-OR to preserve data integrity copy \tdata to root folder 
+
+To preserve data integrity copy \tdata to root folder 
 
 and open in intergrated Terminal running comand line 
 
