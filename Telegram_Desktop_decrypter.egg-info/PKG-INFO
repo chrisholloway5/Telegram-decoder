@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: Telegram-Desktop-decrypter
+Version: 1.1
+License-File: LICENSE
+Requires-Dist: tgcrypto
+Requires-Dist: requests
+Dynamic: license-file
+Dynamic: requires-dist
